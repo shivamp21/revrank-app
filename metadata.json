@@ -1,0 +1,7 @@
+{
+  "name": "RevRank",
+  "description": "Snap, identify, and score cars you spot in the wild. Build your dream garage and compete on the leaderboard.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
